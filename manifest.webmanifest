@@ -1,0 +1,14 @@
+{
+  "name": "日常紀錄簿",
+  "short_name": "日常紀錄簿",
+  "description": "個人實驗紀錄與商品價格管理",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4ef",
+  "theme_color": "#f4f4ef",
+  "icons": [
+    { "src": "icons/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable" }
+  ]
+}
